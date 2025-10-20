@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Max Hollaway</title>
+    <link
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="sidebar-header">
+        <img src="./assests/Logo.PNG" />
+      </div>
+      <div class="mb-3">
+        <div class="icon-wrapper">
+          <i class="bi bi-search"></i>
+        </div>
+      </div>
+      <a href="#" class="nav-link">
+        <i class="bi bi-bookmark-dash"></i>
+        <i class="bi bi-chevron-right arrow-icon"></i>
+      </a>
+      <div class="divider"></div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-link">
+          <i class="bi bi-columns-gap"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-person-plus"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-people"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-arrows-angle-expand"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-calendar4-week"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-tag"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-file-earmark-text"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-award"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-chat-dots"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-bar-chart-line"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-gear"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="bi bi-toggles2"></i>
+          <i class="bi bi-chevron-right arrow-icon"></i>
+        </a>
+      </nav>
+    </div>
+
+    <div class="main-content">
+      <nav class="top-nav">
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" placeholder="Search contact" />
+        </div>
+        <div class="nav-icons">
+          <div class="icon-wrapper">
+            <i class="bi bi-person-plus"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-people"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-percent"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-calendar4-week"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-clipboard-check"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-chat-dots"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-clipboard-data"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-question-square"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-bell"></i>
+          </div>
+          <div class="icon-wrapper">
+            <i class="bi bi-clock"></i>
+          </div>
+          <div class="theme-toggle-wrapper">
+            <div class="icon-wrapper theme-toggle">
+              <i class="bi bi-moon-fill"></i>
+            </div>
+            <div class="icon-wrapper theme-toggle">
+              <i class="bi bi-sun"></i>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <img src="./assests/karate.png" alt="Profile" class="profile-pic" />
+            <div class="d-flex flex-column">
+              <span>Savannah Nguyen</span>
+              <span>Admin</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="d-flex">
+        <div class="p-2 w-25">
+          <div class="profile-img-container">
+            <img src="./assests/karate.png" alt="Max Hollaway Profile" />
+            <div class="camera-icon-overlay">
+              <i class="fas fa-camera"></i>
+            </div>
+          </div>
+
+          <h5 class="fw-bold mb-3">Max Hollaway</h5>
+
+          <button
+            class="btn btn-primary w-100 mb-3 d-flex align-items-center justify-content-center"
+          >
+            <i class="bi bi-lightning-charge-fill me-2"></i> Quick Actions
+            <i class="bi bi-chevron-down me-2 px-2"></i>
+          </button>
+
+          <div class="row g-2 mb-4">
+            <div class="col-6">
+              <button
+                class="btn btn-outline-secondary w-100 d-flex align-items-center justify-content-center text-primary"
+              >
+                <i class="bi bi-wallet2 fs-5 me-2"></i>
+                <small>Add Credit</small>
+              </button>
+            </div>
+
+            <div class="col-6">
+              <button
+                class="btn btn-outline-secondary w-100 d-flex align-items-center justify-content-center text-primary"
+              >
+                <i class="bi bi-person-plus fs-5 me-2"></i>
+                <small>Create Workout</small>
+              </button>
+            </div>
+
+            <div class="col-6">
+              <button
+                class="btn btn-outline-secondary w-100 d-flex align-items-center justify-content-center text-primary"
+              >
+                <i class="bi bi-heart fs-5 me-2"></i>
+                <small>Show Fitness</small>
+              </button>
+            </div>
+
+            <div class="col-6">
+              <button
+                class="btn btn-outline-secondary w-100 d-flex align-items-center justify-content-center text-primary"
+              >
+                <i class="bi bi-upc-scan fs-5 me-2"></i>
+                <small>Bar Code Print</small>
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-3 mb-3">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-chevron-down text-white me-2"></i>
+                <h6 class="fw-semibold mb-0 text-white">Personal Info</h6>
+              </div>
+              <i class="bi bi-pencil-square text-secondary"></i>
+            </div>
+
+            <div class="info-section">
+              <div class="info-row">
+                <span class="label">Pronunciation</span>
+                <span class="value"><i class="bi bi-volume-up-fill"></i></span>
+              </div>
+
+              <div class="info-row">
+                <span class="label">Using Student App</span>
+                <span class="value text-white"
+                  ><i class="bi bi-phone me-2"></i>No</span
+                >
+              </div>
+
+              <div class="info-row">
+                <span class="label">Mobile Phone</span>
+                <span class="value text-white"
+                  ><i class="bi bi-phone me-2"></i>(473) 555–0927</span
+                >
+              </div>
+
+              <div class="info-row">
+                <span class="label">Mobile Phone #2</span>
+                <a href="#" class="value text-primary text-decoration-none">
+                  <i class="bi bi-plus-circle-fill me-2"></i>add new Phone
+                </a>
+              </div>
+
+              <div class="info-row">
+                <span class="label">Email Address</span>
+                <span class="value text-primary"
+                  ><i class="bi bi-envelope me-2"></i>izzy@gmail.com</span
+                >
+              </div>
+
+              <div class="info-row border-0">
+                <span class="label">Email Address #2</span>
+                <a href="#" class="value text-primary text-decoration-none">
+                  <i class="bi bi-plus-circle-fill me-2"></i>add new Email
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-3">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-chevron-down text-white me-2"></i>
+                <h6 class="fw-semibold mb-0">Tags</h6>
+              </div>
+              <i class="bi bi-plus-lg text-primary"></i>
+            </div>
+
+            <div class="tags-section mt-2">
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge tag-badge"
+                  ><i class="bi bi-tag me-1"></i> benefits-focus</span
+                >
+                <span class="badge tag-badge"
+                  ><i class="bi bi-tag me-1"></i> attended-appointment</span
+                >
+                <span class="badge tag-badge"
+                  ><i class="bi bi-tag me-1"></i> bought-uniform</span
+                >
+                <span class="badge tag-badge"
+                  ><i class="bi bi-tag me-1"></i> interested-in-kungfu</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-2 w-75">
+          <div class="py-2 px-0">
+            <ul class="nav justify-content-between">
+              <li class="nav-item d-flex align-items-center">
+                <a class="nav-link text-decoration-none" href="#">
+                  <i class="bi bi-person"></i> Profile
+                </a>
+              </li>
+              <li class="nav-item d-flex align-items-center">
+                <a class="nav-link text-decoration-none" href="#">
+                  <i class="bi bi-journal-text"></i> Notes
+                </a>
+              </li>
+              <li class="nav-item d-flex align-items-center">
+                <a class="nav-link text-decoration-none" href="#">
+                  <i class="bi bi-chat-dots"></i> Communication
+                </a>
+              </li>
+              <li class="nav-item d-flex align-items-center">
+                <a class="nav-link text-decoration-none" href="#">
+                  <i class="bi bi-activity"></i> Workouts
+                </a>
+              </li>
+              <li class="nav-item d-flex align-items-center">
+                <a class="nav-link text-decoration-none" href="#">
+                  <i class="bi bi-calendar-check"></i> Attendance
+                </a>
+              </li>
+              <li class="nav-item d-flex align-items-center">
+                <a class="nav-link text-decoration-none active" href="#">
+                  <i class="bi bi-receipt"></i> Invoice
+                </a>
+              </li>
+
+              <li class="nav-item d-flex align-items-center mx-3">
+                <a class="nav-link text-decoration-none" href="#">
+                  <i class="bi bi-diagram-3"></i> Ranks
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="px-2 py-3 bg-dark">
+            <div class="row g-3">
+              <div class="col-md">
+                <div class="stat-card gradient-blue p-3 rounded-2 shadow-sm">
+                  <div
+                    class="d-flex justify-content-between align-items-start mb-2"
+                  >
+                    <div>
+                      <h6 class="fw-semibold mb-0 text-dark">Email Sent</h6>
+                      <small class="text-secondary">Last 60 days</small>
+                    </div>
+                    <i class="bi bi-envelope-fill fs-5"></i>
+                  </div>
+                  <h4 class="fw-bold text-dark mb-1">6</h4>
+                  <div class="bottom-info">
+                    <div
+                      class="d-flex justify-content-between small text-secondary"
+                    >
+                      <span>Opened: 1</span>
+                      <span>Bounce: 1</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md">
+                <div class="stat-card gradient-purple p-3 rounded-2 shadow-sm">
+                  <div
+                    class="d-flex justify-content-between align-items-start mb-2"
+                  >
+                    <div>
+                      <h6 class="fw-semibold mb-0 text-dark">
+                        Appointment Booked
+                      </h6>
+                    </div>
+                    <i class="bi bi-camera-video-fill fs-5"></i>
+                  </div>
+                  <h4 class="fw-bold text-dark mb-1">0</h4>
+                  <div
+                    class="d-flex justify-content-between small text-secondary"
+                  >
+                    <span>Showed: 0</span>
+                    <span>No show: 0</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md">
+                <div class="stat-card gradient-pink p-3 rounded-2 shadow-sm">
+                  <div
+                    class="d-flex justify-content-between align-items-start mb-2"
+                  >
+                    <div>
+                      <h6 class="fw-semibold mb-0 text-dark">
+                        Total Attendance
+                      </h6>
+                    </div>
+                    <i class="bi bi-people-fill fs-5"></i>
+                  </div>
+                  <h4 class="fw-bold text-dark mb-1">81</h4>
+                  <div
+                    class="d-flex justify-content-between small text-secondary"
+                  >
+                    <span>Last: 7</span>
+                    <span>Last: 30</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between small text-secondary"
+                  >
+                    <span>Days: 3</span>
+                    <span>Days: 21</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md">
+                <div class="stat-card gradient-green p-3 rounded-2 shadow-sm">
+                  <div
+                    class="d-flex justify-content-between align-items-start mb-2"
+                  >
+                    <div>
+                      <h6 class="fw-semibold mb-0 text-dark">Tasks</h6>
+                    </div>
+                    <i class="bi bi-clipboard-check-fill fs-5"></i>
+                  </div>
+                  <h4 class="fw-bold text-dark mb-1">3</h4>
+                  <div
+                    class="d-flex justify-content-between small text-secondary"
+                  >
+                    <span>Completed: 3</span>
+                    <span>Overdue: 3</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md">
+                <div class="stat-card gradient-gray p-3 rounded-2 shadow-sm">
+                  <div
+                    class="d-flex justify-content-between align-items-start mb-2"
+                  >
+                    <div>
+                      <h6 class="fw-semibold mb-0 text-dark">Invoices</h6>
+                    </div>
+                    <i class="bi-file-earmark-text-fill fs-5"></i>
+                  </div>
+                  <h4 class="fw-bold text-dark mb-1">3</h4>
+                  <div
+                    class="d-flex justify-content-between small text-secondary"
+                  >
+                    <span>Completed: 3</span>
+                    <span>Overdue: 3</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-2">
+            <div class="invoices-section" style="padding: 0">
+              <div
+                class="section-header d-flex justify-content-between align-items-center"
+              >
+                <div class="d-flex flex-column align-items-start">
+                  <h3 class="text-white mb-0">Invoices / Payments</h3>
+                  <span class="invoice-count">45 Invoices</span>
+                </div>
+                <button
+                  class="btn btn-primary text-white btn-sm d-flex align-items-center"
+                >
+                  <i class="fas fa-print me-1 text-white"></i> Print Payments
+                </button>
+              </div>
+
+              <div class="filter-tabs">
+                <button class="tab-btn active">Actions</button>
+                <button class="tab-btn">Only Paid</button>
+                <button class="tab-btn">Only Paid</button>
+              </div>
+
+              <div class="invoice-table">
+                <div class="table-header">
+                  <div>Date</div>
+                  <div>Invoice Summary</div>
+                  <div>Amount Paid</div>
+                  <div>Amount Owed</div>
+                  <div>Action</div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    12/17/2024
+                    <small class="d-block">11:55am</small>
+                  </div>
+                  <div class="summary">
+                    <strong>Qty:1, Sparring Gloves</strong>
+                    <small
+                      >Qty-1, Black Hyper T-Shirt (Small) - Size - Small</small
+                    >
+                    <small class="d-block"
+                      >Qty-1, White Hyper T-Shirt (Small) - Size - Small</small
+                    >
+                    <small class="d-block"
+                      >Qty-1, Century Mouth Guard, White</small
+                    >
+                    <br />
+                    <strong>Payments</strong>
+                    <small>CC Terminal 12/17/2024 - Amt: $125.68</small>
+                  </div>
+                  <div class="amount-paid">$125.68</div>
+                  <div class="amount-owed">$0.00</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    12/12/2024
+                    <small class="d-block">04:05am</small>
+                  </div>
+                  <div class="summary">
+                    <strong
+                      >Qty:1, Black Hyper T-Shirt (Small) - Size - Small</strong
+                    >
+                    <small>No payments found.</small>
+                  </div>
+                  <div class="amount-paid">$0.00</div>
+                  <div class="amount-owed">$21.67</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    12/10/2024
+                    <small class="d-block">05:47am</small>
+                  </div>
+                  <div class="summary">
+                    <strong>Qty:1, Century Mouth Guard, Black</strong>
+                    <small
+                      >Qty-1, Black Hyper T-Shirt (Small) - Size - Small</small
+                    >
+                    <small class="d-block"
+                      >Qty-1, White Hyper T-Shirt (Small) - Size - Small</small
+                    >
+                  </div>
+                  <div class="amount-paid">$131.11</div>
+                  <div class="amount-owed">$0.00</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    10/02/2024
+                    <small class="d-block">03:51am</small>
+                  </div>
+                  <div class="summary">
+                    <strong>Qty:1, Membership Down Payment</strong>
+                    <small>Qty:1, Sanabul Taekwondo Gloves</small>
+                    <small class="d-block"
+                      >Qty-1, Century Mouth Gurd, Green</small
+                    >
+                    <br />
+                    <strong>Payments</strong>
+                    <small>CC Terminal 10/12/2024 - Amt: $178.76</small>
+                  </div>
+                  <div class="amount-paid">$178.76</div>
+                  <div class="amount-owed">$0.00</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    12/12/2024
+                    <small class="d-block">04:05am</small>
+                  </div>
+                  <div class="summary">
+                    <strong
+                      >Qty:1, Black Hyper T-Shirt (Small) - Size - Small</strong
+                    >
+                    <small>No payments found.</small>
+                  </div>
+                  <div class="amount-paid">$0.00</div>
+                  <div class="amount-owed">$21.67</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    12/10/2024
+                    <small class="d-block">05:47am</small>
+                  </div>
+                  <div class="summary">
+                    <strong>Qty:1, Century Mouth Guard, Black</strong>
+                    <small
+                      >Qty-1, Black Hyper T-Shirt (Small) - Size - Small</small
+                    >
+                    <small class="d-block"
+                      >Qty-1, White Hyper T-Shirt (Small) - Size - Small</small
+                    >
+                  </div>
+                  <div class="amount-paid">$131.11</div>
+                  <div class="amount-owed">$0.00</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="invoice-row">
+                  <div class="date">
+                    10/02/2024
+                    <small class="d-block">03:51am</small>
+                  </div>
+                  <div class="summary">
+                    <strong>Qty:1, Membership Down Payment</strong>
+                    <small>Qty:1, Sanabul Taekwondo Gloves</small>
+                    <small class="d-block"
+                      >Qty-1, Century Mouth Gurd, Green</small
+                    >
+                    <br />
+                    <strong>Payments</strong>
+                    <small>CC Terminal 10/12/2024 - Amt: $178.76</small>
+                  </div>
+                  <div class="amount-paid">$178.76</div>
+                  <div class="amount-owed">$0.00</div>
+                  <div class="action">
+                    <a href="#" class="btn-link">View</a>
+                  </div>
+                </div>
+
+                <div class="table-footer">
+                  <div class="total-info">
+                    <span
+                      >Total Paid:
+                      <strong style="color: white">$8272.28</strong></span
+                    >
+                    <span class="ms-4"
+                      >Total Owed:
+                      <strong style="color: white">$21.67</strong></span
+                    >
+                  </div>
+
+                  <div class="pagination justify-content-center mt-2">
+                    <button class="btn-sm me-2">Prev</button>
+                    <div class="page-numbers d-flex">
+                      <span class="page-number active">1</span>
+                      <span class="page-number">2</span>
+                      <span class="page-number">3</span>
+                      <span class="page-number">10</span>
+                    </div>
+                    <button class="btn-sm ms-2">Next</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
